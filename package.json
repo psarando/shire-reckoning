@@ -47,7 +47,7 @@
     "@types/react": "^18.2.34",
     "@types/react-dom": "^18.2.14",
     "autoprefixer": "^10.4.16",
-    "chromatic": "^7.6.0",
+    "chromatic": "^19.0.3",
     "css-minimizer-webpack-plugin": "^8.0.0",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
